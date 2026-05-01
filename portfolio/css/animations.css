@@ -1,0 +1,35 @@
+/*  Scroll reveal animations  */
+
+/* Initial hidden state */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.55s ease,
+    transform 0.55s ease;
+}
+
+/* Triggered by JS when in viewport */
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Stagger cards inside grids */
+.projects__grid .card:nth-child(2) {
+  transition-delay: 0.1s;
+}
+.projects__grid .card:nth-child(3) {
+  transition-delay: 0.2s;
+}
+.skills__grid .skills__group:nth-child(2) {
+  transition-delay: 0.1s;
+}
+.skills__grid .skills__group:nth-child(3) {
+  transition-delay: 0.2s;
+}
+
+/* Active nav link */
+.nav__links a.active {
+  color: var(--accent) !important;
+}
